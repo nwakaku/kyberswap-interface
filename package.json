@@ -100,15 +100,15 @@
     "i18n:extract": "lingui extract",
     "i18n:compile": "lingui compile",
     "i18n": "yarn i18n:extract && yarn i18n:compile",
-    "start": "react-app-rewired start",
-    "start-local": "env-cmd -f .env.local react-app-rewired start",
-    "start-dev": "env-cmd -f .env.dev react-app-rewired start",
-    "start-stg": "env-cmd -f .env.stg react-app-rewired start",
-    "start-production": "env-cmd -f .env.production react-app-rewired start",
-    "build": "yarn i18n && env-cmd -f .env react-app-rewired build",
-    "build-dev": "yarn i18n && env-cmd -f .env.dev react-app-rewired build",
-    "build-stg": "yarn i18n && env-cmd -f .env.stg react-app-rewired build",
-    "build-prod": "yarn i18n && env-cmd -f .env.production react-app-rewired build",
+    "start": "node init && react-app-rewired start",
+    "start-local": "node init && env-cmd -f .env.local react-app-rewired start",
+    "start-dev": "node init && env-cmd -f .env.dev react-app-rewired start",
+    "start-stg": "node init && env-cmd -f .env.stg react-app-rewired start",
+    "start-production": "node init && env-cmd -f .env.production react-app-rewired start",
+    "build": "node init && yarn i18n && env-cmd -f .env react-app-rewired build",
+    "build-dev": "node init && yarn i18n && env-cmd -f .env.dev react-app-rewired build",
+    "build-stg": "node init && yarn i18n && env-cmd -f .env.stg react-app-rewired build",
+    "build-prod": "node init && yarn i18n && env-cmd -f .env.production react-app-rewired build",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject",
     "analyze": "source-map-explorer 'build/static/js/*.js'",
@@ -164,4 +164,3 @@
     "uuidv4": "^6.2.12"
   }
 }
-
